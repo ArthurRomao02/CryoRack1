@@ -1,0 +1,1 @@
+console.log('CryoRack site carregado com sucesso!');
